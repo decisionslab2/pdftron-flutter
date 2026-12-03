@@ -834,6 +834,14 @@
                         documentController.bookmarkPageButtonHidden = ![quickBookmarkCreation boolValue];
                     }
                 }
+                else if ([key isEqualToString:PTHideHighlightMagnifierKey])
+                {
+                    NSNumber* hideHighlightMagnifier = [PdftronFlutterPlugin getConfigValue:configPairs configKey:PTHideHighlightMagnifierKey class:[NSNumber class] error:&error];
+
+                    if (!error && hideHighlightMagnifier) {
+                        documentController.highlightMagnifierHidden = [hideHighlightMagnifier boolValue];
+                    }
+                }
                 // Hygen Generated Configs
                 else if ([key isEqualToString:PTMaxSignatureCountKey])
                 {

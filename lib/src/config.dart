@@ -84,6 +84,7 @@ class Config {
   var _annotationManagerUndoMode;
   var _annotationToolbarAlignment;
   var _hideScrollbars;
+  var _hideHighlightMagnifier;
   var _quickBookmarkCreation;
   var _fullScreenModeEnabled;
 
@@ -585,6 +586,8 @@ class Config {
   /// Defaults to false. iOS only.
   set hideScrollbars(bool value) => _hideScrollbars = value;
 
+  set hideHighlightMagnifier(bool value) => _hideHighlightMagnifier = value;
+
   /// Whether a bookmark creation button will be included in the bottom toolbar.
   ///
   /// Pressing the button will booksmark the current page. Defaults to false.
@@ -687,6 +690,7 @@ class Config {
         _annotationToolbarAlignment = json['annotationToolbarAlignment'],
         _outlineListEditingEnabled = json['outlineListEditingEnabled'],
         _hideScrollbars = json['hideScrollbars'],
+        _hideHighlightMagnifier = json['hideHighlightMagnifier'],
         _quickBookmarkCreation = json['quickBookmarkCreation'],
 
         // Hygen Generated Configs (3)
@@ -775,6 +779,7 @@ class Config {
         'annotationToolbarAlignment': _annotationToolbarAlignment,
         'outlineListEditingEnabled': _outlineListEditingEnabled,
         'hideScrollbars': _hideScrollbars,
+        'hideHighlightMagnifier': _hideHighlightMagnifier,
         'quickBookmarkCreation': _quickBookmarkCreation,
         'fullScreenModeEnabled': _fullScreenModeEnabled,
 

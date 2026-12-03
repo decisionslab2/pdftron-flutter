@@ -74,6 +74,7 @@ static NSString * const PTAnnotationManagerEditModeKey = @"annotationManagerEdit
 static NSString * const PTAnnotationManagerUndoModeKey = @"annotationManagerUndoMode";
 static NSString * const PTAnnotationToolbarAlignmentKey = @"annotationToolbarAlignment";
 static NSString * const PTHideScrollbarsKey = @"hideScrollbars";
+static NSString * const PTHideHighlightMagnifierKey = @"hideHighlightMagnifier";
 static NSString * const PTQuickBookmarkCreationKey = @"quickBookmarkCreation";
 
 // Hygen Generated Configs

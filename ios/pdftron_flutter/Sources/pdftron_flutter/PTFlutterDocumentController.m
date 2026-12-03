@@ -2035,10 +2035,34 @@ static BOOL PT_addMethod(Class cls, SEL selector, void (^block)(id))
 @end
 
 #pragma mark - FLTextHighlightCreate
+@interface PTTextMarkupCreate (FLLoupe)
+
+- (void)addLoupeAtMagnifyPoint:(CGPoint)magnifyPoint touchPoint:(CGPoint)touchPoint;
+
+@end
+
 @implementation FLTextHighlightCreate
+
+- (BOOL)isMagnifierHidden
+{
+    UIResponder *responder = self;
+    while (responder) {
+        if ([responder isKindOfClass:[PTFlutterDocumentController class]]) {
+            return ((PTFlutterDocumentController *)responder).highlightMagnifierHidden;
+        }
+        responder = responder.nextResponder;
+    }
+    return NO;
+}
 
 - (void)addLoupeAtMagnifyPoint:(CGPoint)magnifyPoint touchPoint:(CGPoint)touchPoint
 {
+    if ([self isMagnifierHidden]) {
+        return;
+    }
+    if ([PTTextHighlightCreate instancesRespondToSelector:_cmd]) {
+        [super addLoupeAtMagnifyPoint:magnifyPoint touchPoint:touchPoint];
+    }
 }
 
 @end
