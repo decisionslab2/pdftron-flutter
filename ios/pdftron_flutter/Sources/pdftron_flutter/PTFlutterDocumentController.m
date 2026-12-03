@@ -2034,6 +2034,15 @@ static BOOL PT_addMethod(Class cls, SEL selector, void (^block)(id))
 
 @end
 
+#pragma mark - FLTextHighlightCreate
+@implementation FLTextHighlightCreate
+
+- (void)addLoupeAtMagnifyPoint:(CGPoint)magnifyPoint touchPoint:(CGPoint)touchPoint
+{
+}
+
+@end
+
 #pragma mark - PTFlutterTabbedDocumentController
 @implementation PTFlutterTabbedDocumentController
 

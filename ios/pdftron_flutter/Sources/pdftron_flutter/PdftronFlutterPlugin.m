@@ -125,6 +125,8 @@
     [PTOverrides overrideClass:[PTDocumentController class] withClass:[PTFlutterDocumentController class]];
     
     [PTOverrides overrideClass:[PTThumbnailsViewController class] withClass:[FLThumbnailsViewController class]];
+
+    [PTOverrides overrideClass:[PTTextHighlightCreate class] withClass:[FLTextHighlightCreate class]];
 }
 
 - (void)registerEventChannels:(NSObject<FlutterBinaryMessenger> *)messenger

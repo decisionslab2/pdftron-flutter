@@ -127,6 +127,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
+@interface FLTextHighlightCreate : PTTextHighlightCreate
+
+@end
+
 @interface PTFlutterTabbedDocumentController: PTTabbedDocumentViewController
 
 @property (nonatomic, retain) NSMutableArray *tempFiles;
